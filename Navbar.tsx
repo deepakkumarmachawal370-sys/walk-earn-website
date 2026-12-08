@@ -1,7 +1,6 @@
 import { Menu, X } from 'lucide-react';
 import { useState } from 'react';
-import { APP_CONFIG, AppRoute } from '../config/appConfig';
-
+import { APP_CONFIG, AppRoute } from './appConfig';
 interface NavbarProps {
   currentRoute: AppRoute;
   onNavigate: (route: AppRoute, hash?: string) => void;
