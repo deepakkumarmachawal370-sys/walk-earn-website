@@ -1,7 +1,6 @@
 import { ArrowLeft, CheckCircle2, HelpCircle, Mail, Send } from 'lucide-react';
 import { FormEvent, useState } from 'react';
-import { APP_CONFIG, AppRoute } from '../config/appConfig';
-
+import { APP_CONFIG, AppRoute } from './appConfig'
 interface ContactPageProps {
   onNavigate: (route: AppRoute, hash?: string) => void;
 }
