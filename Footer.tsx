@@ -1,4 +1,4 @@
-import { APP_CONFIG, AppRoute } from '../config/appConfig';
+import { APP_CONFIG, AppRoute } from './appConfig';
 
 interface FooterProps {
   onNavigate: (route: AppRoute, hash?: string) => void;
