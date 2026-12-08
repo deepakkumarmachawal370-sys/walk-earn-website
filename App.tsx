@@ -3,14 +3,15 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+
 import { useCallback, useEffect, useState } from 'react';
-import { Footer } from './components/Footer';
-import { Navbar } from './components/Navbar';
-import { APP_CONFIG, AppRoute } from './config/appConfig';
-import { ContactPage } from './pages/ContactPage';
-import { HomePage } from './pages/HomePage';
-import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage';
-import { TermsPage } from './pages/TermsPage';
+import { Footer } from './Footer';
+import { Navbar } from './Navbar';
+import { APP_CONFIG, AppRoute } from './appConfig';
+import { ContactPage } from './ContactPage';
+import { HomePage } from './HomePage';
+import { PrivacyPolicyPage } from './PrivacyPolicyPage';
+import { TermsPage } from './TermsPage';
 
 function resolveRoute(pathname: string): AppRoute {
   const clean = pathname.replace(/\/+$/, '') || '/';
