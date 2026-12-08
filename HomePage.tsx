@@ -14,8 +14,8 @@ import {
   User,
 } from 'lucide-react';
 import { motion, useReducedMotion } from 'motion/react';
-import { PhoneMockup } from '../components/PhoneMockup';
-import { APP_CONFIG, AppRoute } from '../config/appConfig';
+import { PhoneMockup } from './PhoneMockup';
+import { APP_CONFIG, AppRoute } from './appConfig';
 
 interface HomePageProps {
   onNavigate: (route: AppRoute, hash?: string) => void;
