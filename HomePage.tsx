@@ -304,7 +304,14 @@ export function HomePage({ onNavigate }: HomePageProps) {
         </div>
       </section>
       <AdvertisementSlot type="native" />
-
+    <a
+  href="https://arwf.org/4/9e789e130b3178c448cc63bf1e536aed"
+  target="_blank"
+  rel="noopener noreferrer sponsored"
+  className="inline-block rounded-lg bg-green-600 px-5 py-3 text-white"
+>
+  Sponsored Offers
+</a>
       {/* How It Works */}
       <section id="how-it-works" className="border-b border-[#E2ECE6] bg-[#F7FAF8] py-16 sm:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
