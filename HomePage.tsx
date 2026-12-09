@@ -242,6 +242,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
           </div>
         </div>
       </section>
+      <AdvertisementSlot type="banner" />
 
       {/* Features Section */}
       <section id="features" className="border-b border-[#E2ECE6] bg-white py-16 sm:py-24">
