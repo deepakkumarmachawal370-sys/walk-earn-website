@@ -16,7 +16,7 @@ import {
 import { motion, useReducedMotion } from 'motion/react';
 import { PhoneMockup } from './PhoneMockup';
 import { APP_CONFIG, AppRoute } from './appConfig';
-
+import { AdvertisementSlot } from "./AdvertisementSlot";
 interface HomePageProps {
   onNavigate: (route: AppRoute, hash?: string) => void;
 }
