@@ -303,6 +303,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
           </div>
         </div>
       </section>
+      <AdvertisementSlot type="native" />
 
       {/* How It Works */}
       <section id="how-it-works" className="border-b border-[#E2ECE6] bg-[#F7FAF8] py-16 sm:py-24">
